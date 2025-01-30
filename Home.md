@@ -1,28 +1,44 @@
-Welcome to the Globio wiki!
+# Welcome to the Globio Wiki!
 
-The Repository aims at preparing data to be ingested by a trained NN model in order to reconstruct new observations. 
-Each branch aims at manipulating different datasets in order to obtain a Quality checked dataset with a WMO/profiles structure :
+The **Globio Repository** aims at preparing data to be ingested by a trained NN model in order to reconstruct new observations.   
+Each branch processes different datasets to obtain a **quality-checked dataset** with a common **WMO/profiles** structure.
 
-Branch: main   --> Coriolis Dataset available at ftp.ifremer.fr 
-Branch: SEANOE --> DM chla  Dataset available at https://www.seanoe.org/data/00911/102324/)
+## 🌍 Repository Structure
 
-My work can be essentially divided into 2 phases:
+### Branches and Datasets
+- **`main`** → Coriolis Dataset (available via ftp://ftp.ifremer.fr)
+- **`SEANOE`** → DM Chl-a Dataset (available at [SEANOE](https://www.seanoe.org/data/00911/102324/))
 
-1. downloading of data: 
-Branch: main : Coriolis dataset the downloading of files occurs via ftp, the procedure is automatised as follows:
-[0_DOWNLOAD_data_from_CORIOLISftp](https://github.com/CarolinaAmadio/Globio/tree/main/0_DOWNLOAD_data_from_CORIOLISftp)
+---
 
-at this step we run 3 different jobs:
-1a job_downloader_parallel
-1b job_count_number_of_downloaded
-1c job_build_dataset
+## 📌 Workflow Overview
+The process is divided into two main phases:
 
-Branch: SEANOE the download was done manually from the SEANOE website
+### 1️⃣ Data Downloading
+#### **Branch: `main` (Coriolis Dataset)**
+The downloading process is automated via **FTP**, and structured as follows:  
+🔹 **[0_DOWNLOAD_data_from_CORIOLISftp](https://github.com/CarolinaAmadio/Globio/tree/main/0_DOWNLOAD_data_from_CORIOLISftp)**  
+
+At this stage, three separate jobs are executed:
+1. **`job_downloader_parallel`** → Handles parallelized downloading  
+2. **`job_count_number_of_downloaded`** → Verifies the number of downloaded files  
+3. **`job_build_dataset`** → Constructs the dataset  
+
+#### **Branch: `SEANOE`**
+The dataset was manually downloaded from the **SEANOE** website.
+
+### 2️⃣ Building a Quality-Checked Dataset
+🔹 **[1_BUILD_CHECKED_DATASET](https://github.com/CarolinaAmadio/Globio/tree/main/1_BUILD_CHECKED_DATASET)**  
+
+📌  This phase processes and structures the dataset to ensure consistency and quality control checks as shown here: 
 
 
-2. building of a qced dataset [1_BUILD_CHECKED_DATASET](https://github.com/CarolinaAmadio/Globio/tree/main/1_BUILD_CHECKED_DATASET)
+![Dataset Structure](https://github.com/user-attachments/assets/558373cb-9d5d-4c41-bc67-73541db5f851) 
+---
+
+## 📊 Data Analysis
+Once the dataset is built, various **analysis tasks** can be performed.
 
 
-after that some Analysis can be performed. 
 
-
+---
