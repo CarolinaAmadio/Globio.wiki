@@ -49,11 +49,10 @@ The entire procedure was automatised by filling and submitting the file job_laun
  
 2. **`1_plotbar_basin.py`** →  (Deprecated). The file paths must be set within the script before running it. Taking as input the previously created files and processing one variable at a time, it generates bar plots showing profile availability per basin for a single spatial variable.
 
-es for nitrate in the SEANOE_QCed dataset: 
+For examplefor nitrate in the SEANOE_QCed dataset: 
 
-<div style="text-align: center;">
-  <img src="https://github.com/user-attachments/assets/11f1de4e-a3f3-4625-9d03-341115535fbd" width="400">
-</div>
+<img src="https://github.com/user-attachments/assets/11f1de4e-a3f3-4625-9d03-341115535fbd" width="400" style="display: block; margin: auto;">
+
 
 
 3. **`1_plot_map_mission_b_allvars.py`** → 
