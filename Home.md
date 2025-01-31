@@ -39,9 +39,22 @@ The dataset was manually downloaded from the SEANOE website.
 
 ## 📊 Data Analysis
 
-Once the dataset is built, various analysis tasks can be performed using scripts. Since the preliminary steps have created datasets with the same structure, ** 2_DATASET_ANALYSIS ** is common to all datasets.
-  
+Once the dataset is built, various analysis tasks can be performed using scripts. Since the preliminary steps have created datasets with the same structure, ** 2_DATASET_ANALYSIS ** is common to all datasets. 
+
+The entire procedure was automatised by filling and submitting the file job_launcher_plots :
+1. **`Time_Series_1plot.py`** → based on the bit.sea package (freely downoadable at https://github.com/inogs/bit.sea/tree/master) it create and save *csv files per each variables with main informations. This avoids the need to create a profile list and loop through each profile every time we generate a plot. An example of file is here attached:
+
+![Screen Shot 2025-01-31 at 14 38 07](https://github.com/user-attachments/assets/b2834828-d2a5-4c82-aa71-d787621b9e8c)
+
+ 
+2. **`1_plotbar_basin.py`** →  
+3. **`1_plot_map_mission_b_allvars.py`** →
+3. **`2_table_distribution.py`** →
+
+Here the link to the directory
 ** [2_DATASET_ANALYSIS](https://github.com/CarolinaAmadio/Globio/tree/SEANOE/2_DATASET_ANALYSIS ) ** 
+
+
 
 
 ---
