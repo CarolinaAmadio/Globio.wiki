@@ -18,10 +18,10 @@ For each dataset the procedure is divided into two main phases, the downloading 
 ![Dataset Structure](https://github.com/user-attachments/assets/558373cb-9d5d-4c41-bc67-73541db5f851) 
 
 
-### 1️⃣ Data Downloading
+### A) Data Downloading
 #### **Branch: `main` (Coriolis Dataset)**
 The downloading process is automated via  FTP , and structured as follows:  
-🔹 **[0_DOWNLOAD_data_from_CORIOLISftp](https://github.com/CarolinaAmadio/Globio/tree/main/0_DOWNLOAD_data_from_CORIOLISftp)**  
+ **[0_DOWNLOAD_data_from_CORIOLISftp](https://github.com/CarolinaAmadio/Globio/tree/main/0_DOWNLOAD_data_from_CORIOLISftp)**  
 
 At this stage, three separate jobs are executed:
 1. **`job_downloader_parallel`** → Handles parallelized downloading  
@@ -31,15 +31,17 @@ At this stage, three separate jobs are executed:
 #### **Branch: `SEANOE`**
 The dataset was manually downloaded from the SEANOE website.
 
-### 2️⃣ Building a Quality-Checked Dataset
-🔹 **[1_BUILD_CHECKED_DATASET](https://github.com/CarolinaAmadio/Globio/tree/main/1_BUILD_CHECKED_DATASET)**  
+###  B) Building a Quality-Checked Dataset
+ **[1_BUILD_CHECKED_DATASET](https://github.com/CarolinaAmadio/Globio/tree/main/1_BUILD_CHECKED_DATASET)**  
 
 
 ---
 
 ## 📊 Data Analysis
-Once the dataset is built, various analysis tasks can be performed.
 
+Once the dataset is built, various analysis tasks can be performed using scripts. Since the preliminary steps have created datasets with the same structure, ** 2_DATASET_ANALYSIS ** is common to all datasets.
+  
+** [2_DATASET_ANALYSIS](https://github.com/CarolinaAmadio/Globio/tree/SEANOE/2_DATASET_ANALYSIS ) ** 
 
 
 ---
