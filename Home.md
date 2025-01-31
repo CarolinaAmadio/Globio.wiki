@@ -12,6 +12,10 @@ Each branch processes different datasets to obtain a **quality-checked dataset**
 ---
 
 ## 📌 Workflow Overview
+
+
+![Dataset Structure](https://github.com/user-attachments/assets/558373cb-9d5d-4c41-bc67-73541db5f851) 
+
 The process is divided into two main phases:
 
 ### 1️⃣ Data Downloading
@@ -30,10 +34,7 @@ The dataset was manually downloaded from the **SEANOE** website.
 ### 2️⃣ Building a Quality-Checked Dataset
 🔹 **[1_BUILD_CHECKED_DATASET](https://github.com/CarolinaAmadio/Globio/tree/main/1_BUILD_CHECKED_DATASET)**  
 
-📌  This phase processes and structures the dataset to ensure consistency and quality control checks as shown here: 
 
-
-![Dataset Structure](https://github.com/user-attachments/assets/558373cb-9d5d-4c41-bc67-73541db5f851) 
 ---
 
 ## 📊 Data Analysis
