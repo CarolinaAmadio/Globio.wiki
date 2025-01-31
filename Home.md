@@ -53,10 +53,12 @@ For examplefor nitrate in the SEANOE_QCed dataset:
 
 <img src="https://github.com/user-attachments/assets/11f1de4e-a3f3-4625-9d03-341115535fbd" width="400" style="display: block; margin: auto;">
 
+3. **`1_plot_map_mission_b_allvars.py`** → it create a map of all the BGC sensors position
+![multi_variable_map_21](https://github.com/user-attachments/assets/f9d3bd3f-bfd6-4d0b-8643-334cb67ff09f)
+4. **`2_table_distribution.py`** → It create a barplot to detect the seasonal distribution of profiles per variables
 
 
-3. **`1_plot_map_mission_b_allvars.py`** → 
-3. **`2_table_distribution.py`** →
+![basin_season_O2o](https://github.com/user-attachments/assets/5025579e-9621-4ae8-8787-c9af2008c21c)
 
 Here the link to the directory
 ** [2_DATASET_ANALYSIS](https://github.com/CarolinaAmadio/Globio/tree/SEANOE/2_DATASET_ANALYSIS ) ** 
